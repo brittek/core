@@ -1,0 +1,57 @@
+{
+  "name": "@brittek/bkos",
+  "version": "0.1.0",
+  "description": "Brittek Operating System integration for Vue.js",
+  "main": "index.js",
+  "module": "dist/bkos.esm-bundler.js",
+  "types": "dist/bkos.d.ts",
+  "unpkg": "dist/bkos.global.js",
+  "jsdelivr": "dist/bkos.global.js",
+  "files": [
+    "index.js",
+    "dist",
+    "README.md"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/bkos.d.ts",
+      "import": "./dist/bkos.esm-bundler.js",
+      "require": "./index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "buildOptions": {
+    "name": "BrittekBKOS",
+    "formats": [
+      "esm-bundler",
+      "esm-browser",
+      "cjs",
+      "global"
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brittek/core.git",
+    "directory": "packages/bkos"
+  },
+  "keywords": [
+    "bkos",
+    "brittek",
+    "operating-system",
+    "vue",
+    "vue3",
+    "native",
+    "system-integration"
+  ],
+  "author": "Brittek",
+  "license": "MIT",
+  "homepage": "https://github.com/brittek/core/tree/main/packages/bkos#readme",
+  "dependencies": {
+    "@vue/runtime-core": "workspace:*",
+    "@vue/reactivity": "workspace:*",
+    "@vue/shared": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.2"
+  }
+}
