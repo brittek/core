@@ -17,26 +17,20 @@ export class SystemBridge {
       return
     }
 
-    console.log('[BKOS] Initializing system bridge...')
     this.validatePermissions()
     this.setupSystemHooks()
     this.initialized = true
-    console.log('[BKOS] System bridge initialized')
   }
 
   private validatePermissions(): void {
     // TODO: Implement permission validation
-    const required = this.config.permissions
-    console.log('[BKOS] Validating permissions:', required)
   }
 
   private setupSystemHooks(): void {
     // TODO: Setup system-level hooks
     if (this.config.ipcEnabled) {
-      console.log('[BKOS] IPC enabled')
     }
     if (this.config.nativeRendering) {
-      console.log('[BKOS] Native rendering enabled')
     }
   }
 
@@ -45,7 +39,6 @@ export class SystemBridge {
   }
 
   destroy(): void {
-    console.log('[BKOS] Destroying system bridge')
     this.initialized = false
   }
 }
